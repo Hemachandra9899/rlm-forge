@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "lib": ["deno.window", "deno.ns"],
+    "strict": true
+  },
+  "tasks": {
+    "start": "deno run --allow-net --allow-env src/server.ts"
+  },
+  "exclude": ["./node_modules/**/*"]
+}
